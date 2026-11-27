@@ -1,8 +1,13 @@
-# Aspiring Cybersecurity Specialist
+# Level 7 ACA Degree Apprentice | Digital Audit at Grant Thornton
 
-#### Technical Skills: Python, Lua, Bash, Linux Terminal, Microsoft Office, Google Workspace
+#### Technical Skills: Python, PowerShell, Lua, Bash, Playwright, Linux Terminal, Microsoft Office, Google Workspace
 
 ## 👨‍💻 Projects:
+### Automatic OTJ Logger
+[Source Code & Files](https://github.com/AyaanJK/auto-otj-logger)
+
+A Python and Playwright tool that validates learning entries from a CSV and fills First Intuition OTJ evidence forms in an already-open Brave session. It tracks submitted entries to prevent duplicate work and requires explicit confirmation before submitting.
+
 ### Password Manager
 [Source Code & Files](https://github.com/AyaanJK/password-manager)
 

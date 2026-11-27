@@ -1,7 +1,7 @@
 // Typing animation for hero section
 document.addEventListener('DOMContentLoaded', () => {
     const typedTextElement = document.getElementById('typed-text');
-    const subtitleText = "Aspiring Fintech Professional & A-Level Student";
+    const subtitleText = "ACA Degree Apprentice | Digital Audit";
     let subtitleIndex = 0;
     
     function typeSubtitle() {
