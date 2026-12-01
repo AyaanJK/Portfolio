@@ -6,7 +6,7 @@
 ### Automatic OTJ Logger
 [Source Code & Files](https://github.com/AyaanJK/auto-otj-logger)
 
-A Python and Playwright tool that validates learning entries from a CSV and fills First Intuition OTJ evidence forms in an already-open Brave session. It tracks submitted entries to prevent duplicate work and requires explicit confirmation before submitting.
+A Windows desktop app built with Python and Playwright that validates and previews OTJ learning entries from CSV or XLSX files, then fills First Intuition forms in a dedicated Microsoft Edge or Brave session. It includes a dry run, requires typed confirmation before submitting, tracks previous submissions, and provides searchable submission history.
 
 ### Password Manager
 [Source Code & Files](https://github.com/AyaanJK/password-manager)
@@ -23,11 +23,6 @@ Developed a **Python** script that lets you donwnload one video or even a whole 
 
 A **Bash** script that can bulk rename files in a Linux directory based on a few simple parameters.
 
-### Website Uptime Monitor
-[Source Code & Files](https://github.com/AyaanJK/website-uptime-monitor)
-
-Created a **Lua** script that reads a list of websites from a .txt file that can be edited and returns the network status in the form of 'UP' or 'DOWN'.
-
 ### Password Generator
 [Source Code & Files](https://github.com/AyaanJK/password-generator)
 
@@ -36,7 +31,7 @@ Developed a simple password generator using **Python**. The script lets the user
 ### File Organiser
 [Source Code & Files](https://github.com/AyaanJK/file-organiser)
 
-Used **Python** to create a simple script that allows the user to edit the code with the desired directory they want to sort files within. Depending on the extension types, files are sorted in folders with the name of the file type. As it was a beginner project I hadn't yet experimented with libraries such as Tkinter to let the user choose a directory from a GUI.
+A **Python** command-line tool that organises files in a chosen folder by moving them into subfolders based on their file extensions.
 
 ### Snake Game
 [Source Code & Files](https://github.com/AyaanJK/snake-game)
